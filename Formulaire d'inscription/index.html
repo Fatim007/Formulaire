@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>formulaire-d-inscription</title>
+  </head>
+  <body>
+    <div class="hero">
+      <form id="formInscription">
+        <h2>Inscription</h2>
+        <div class="block">
+          <div class="phone">
+            <input type="text" id="Nom" placeholder="Nom" 
+            required>
+            <i class="fa-solid fa-user"></i>
+          </div>
+
+          <div class="mail">
+            <input type="text" id="mail" placeholder="email" 
+            required>
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+
+          <div class="pass">
+            <input type="text" id="passeword" placeholder="Mot de passe" 
+            required>
+            <i class="fa-solid fa-lock"></i>
+          </div>
+        </div>
+        
+        <div class="souvenir">
+            <label for=""><input type="checkbox">Me souvenir</label>
+            <a href="#">Mot de passe oublié?</a>
+          </div>
+        <button>S'incrire</button>
+        <div class="compte">
+          <p>N'avez vous pas un compte? <a href="#">Connexion</a> </p>
+        </div>
+      </form>
+    </div> 
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
